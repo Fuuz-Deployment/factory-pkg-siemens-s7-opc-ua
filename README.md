@@ -5,7 +5,7 @@ simulator (`s7-siemens`), which is [Part 1, Factory Sim Siemens S7 (OPC UA)](htt
 
 Siemens S7-1500, S7-1200 and S7-300 CPUs on S7comm, with the CPU's OPC UA server. Connect to Siemens PLCs with an S7 driver or over OPC UA.
 
-The package adds 1 device, 24 device subscriptions, 3 data flows and 1 screen to your tenant, bound to the device gateway the
+The package adds 1 device, 4 data flows and 1 screen to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 1 device, 24 device subscriptions, 3 data flows and 1 screen to
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim Siemens S7 (OPC UA)@1.1.2.fuuz](Plant%20Sim%20Siemens%20S7%20(OPC%20UA)@1.1.2.fuuz) from this repo.
+   [Plant Sim Siemens S7 (OPC UA)@1.1.3.fuuz](Plant%20Sim%20Siemens%20S7%20(OPC%20UA)@1.1.3.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **Siemens S7 Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 1 device, 24 device subscriptions, 3 data flows and 1 screen to
 - Devices: simsS7Opcua
 - Screens: Plant Sim Siemens S7 Dashboard
 - Routes: Siemens S7 Dashboard
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsS7OpcuaLive
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsS7OpcuaLive, simsS7Subscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 24
 
-Version 1.1.2. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.1.3. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
